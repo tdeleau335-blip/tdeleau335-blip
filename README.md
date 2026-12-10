@@ -34,7 +34,7 @@
 [![Git](https://img.shields.io/badge/Git-F05032.svg?logo=git&logoColor=white)](https://git-scm.com/)
 
 ### En cours d'apprentissage
-[![C](https://img.shields.io/badge/C-En%20apprentissage-00599C.svg?logo=c&logoColor=white)](https://en.cppreference.com/w/c)
+[![Rust](https://img.shields.io/badge/Rust-En%20apprentissage-B7410E.svg?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-En%20apprentissage-F7DF1E.svg?logo=javascript&logoColor=black)](https://developer.mozilla.org/fr/docs/Web/JavaScript)
 
 ---
